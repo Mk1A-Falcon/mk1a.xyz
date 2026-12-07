@@ -17,6 +17,7 @@ header {
 
 #main_body{
   display: inline-block;
+  width: 600px;
   padding: 10px 10px 10px 10px;
   border-radius: 23px;
   border-style: solid;
