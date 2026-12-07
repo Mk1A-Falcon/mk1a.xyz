@@ -25,6 +25,10 @@ header {
   margin-right: 40px;
 }
 
+h1{
+  font-family: "Cinema", serif;
+  color: #9D00FF;
+}
 
 #main_body{
   display: inline-block;
