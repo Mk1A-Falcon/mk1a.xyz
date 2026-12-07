@@ -11,8 +11,10 @@ body {
   margin: 0 0 0 0;
 }
 
-@font-face {
-  font-family: "Cinema";
+@font-face {    /* I stole this from a random insta reel btw */
+  font-family: "Aston";
+  font-weight: 700;
+  font-style: normal;
   src: url("../Fonts/Aston_Script.ttf");
 }
 
@@ -26,8 +28,12 @@ header {
 }
 
 h1{
-  font-family: "Cinema", serif;
+  font-family: "Aston", serif;
   color: #9D00FF;
+}
+.numerouno{
+  font-family: serif;
+  font-style: italic;
 }
 
 #main_body{
