@@ -27,6 +27,10 @@ header {
   border: 4px 4px 4px 4px;
 }
 
+p{
+  text-align: left;
+}
+
 nav{
   background-color:cadetblue;
   padding: 5px 10px 5px 10px;
