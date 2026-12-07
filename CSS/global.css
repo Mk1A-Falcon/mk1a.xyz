@@ -40,6 +40,13 @@ nav{
   border-radius: 25px;
 }
 
+/* emojis from here --> */
+.inline-image{
+  height: 18.72px;
+  width: 18.72px;
+  object-fit: cover;
+  object-position: center;
+}
 
 /* Blog page from here --> */
 
