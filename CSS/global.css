@@ -26,6 +26,9 @@ body {
 header {
   margin-right: 40px;
 }
+a{
+  font-family: "", Arial, Helvetica, sans-serif;
+}
 p{
   margin-bottom: 0px;
   margin-top: 0px;
@@ -33,6 +36,7 @@ p{
 h3{
   margin-top: 0px;
   margin-bottom: 5px;
+
 }
 
 h1{
