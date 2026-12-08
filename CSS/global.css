@@ -1,6 +1,6 @@
 body {
   text-align: center;
-  background-image: url("../Assets/flat_ground.png");
+  background-image: url("../Assets/end.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center;
@@ -26,6 +26,14 @@ body {
 header {
   margin-right: 40px;
 }
+p{
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+h3{
+  margin-top: 0px;
+  margin-bottom: 5px;
+}
 
 h1{
   font-family: "Aston", serif;
@@ -39,7 +47,7 @@ h1{
 #main_body{
   display: inline-block;
   width: 600px;
-  padding: 10px 10px 10px 10px;
+  padding: 15px 15px 15px 15px;
   border-radius: 23px;
   border-style: solid;
   text-align: left;
