@@ -25,18 +25,24 @@ body {
 
 header {
   margin-right: 40px;
+  background-color: black;
+  border-color: white;
+  border-radius: 23px;
+  border-style: solid;
+  
 }
 a{
-  font-family: "", Arial, Helvetica, sans-serif;
+  font-family: "Cinzel Decorative", Arial, Helvetica, sans-serif;
 }
 p{
   margin-bottom: 0px;
   margin-top: 0px;
+  font-family: "Roboto Condensed", serif;
 }
 h3{
   margin-top: 0px;
   margin-bottom: 5px;
-
+  font-family: "Roboto Condensed", Arial, Helvetica, sans-serif;
 }
 
 h1{
