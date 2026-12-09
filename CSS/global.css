@@ -29,7 +29,8 @@ header {
   border-color: white;
   border-radius: 23px;
   border-style: solid;
-  
+  padding-left: 10px;
+  padding-right: 10px;
 }
 a{
   font-family: "Cinzel Decorative", Arial, Helvetica, sans-serif;
@@ -90,12 +91,3 @@ nav{
   object-position: center;
 }
 
-/* Blog page from here --> */
-
-#github_photo{
-  height: 250px;
-  width: 250px;
-  border-radius: 130px;
-  object-fit: cover;
-  object-position: center;
-}
