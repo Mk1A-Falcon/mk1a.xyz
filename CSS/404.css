@@ -19,11 +19,16 @@ img {
 h1 {
   margin: 0 0 0 0;
   color:white;
+  font-family: "Cinzel Decorative", serif;
+}
+@font-face {
+  font-family: "Augie";
+  src: url("../Fonts/augiepixel.ttf");
 }
 p{
   margin: 0 0 0 0;
   color:gray;
-  font-family: "Cinzel Decorative", serif ;
+  font-family: "Augie", serif ;
 }
 a {
   text-decoration:none;
