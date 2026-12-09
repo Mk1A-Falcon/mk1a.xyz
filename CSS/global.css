@@ -29,16 +29,18 @@ header {
   border-color: white;
   border-radius: 23px;
   border-style: solid;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
 }
 a{
   font-family: "Cinzel Decorative", Arial, Helvetica, sans-serif;
+  color: palevioletred;
 }
 p{
   margin-bottom: 0px;
   margin-top: 0px;
   font-family: "Roboto Condensed", serif;
+  font-size: 17px;
 }
 h3{
   margin-top: 0px;
