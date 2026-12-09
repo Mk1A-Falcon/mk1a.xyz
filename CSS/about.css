@@ -21,7 +21,7 @@ body {
 
 #profile{
   display: inline-block;
-  padding: 15px 15px 15px 15px;
+  padding: 10px 10px 10px 10px;
   border-radius: 23px;
   border-style: solid;
   text-align: left;
@@ -33,7 +33,7 @@ body {
 
 #profile-info{
   display: inline-block;
-  padding: 15px 15px 15px 15px;
+  padding: 10px 10px 10px 10px;
   border-radius: 23px;
   border-style: white;
   text-align: left;
