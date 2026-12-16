@@ -38,14 +38,11 @@ button{
   background-color:cornflowerblue;
   border-radius: 23px;
   border-style: solid;
-  padding: 10px 10px 10px 10px;
-  font-size: 24px;
+  padding: 10px 12px 10px 12px;
+  font-size: 20px;
   color:beige;
   font-family: "Cinzel Decorative", serif;
   border-color: black;
-}
-button:hover{
-  background-color: rgba(100,149,237, 0.8);
 }
 button:active{
   background-color: black;
