@@ -1,13 +1,13 @@
 body {
   text-align: center;
-  background-image: url("../Assets/");
+  background-image: url("../Assets/my-best-ever.jpg");
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center;
   min-height: 100vh;
-  display: flex;
   justify-content: center;
   align-items: center;
+  cursor: url(../Assets/..png) 16 16, pointer;
   margin: 0 0 0 0;
 }
 
@@ -17,6 +17,7 @@ body {
   border-radius: 130px;
   object-fit: cover;
   object-position: center;
+  display: block;
 }
 
 #profile{
