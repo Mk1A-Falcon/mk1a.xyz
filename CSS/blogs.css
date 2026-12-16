@@ -4,7 +4,7 @@ body{
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center;
-  min-height: 100vh;
+  min-height: 98.5vh;
   justify-content: center;
   align-items: center;
   margin: 0 0 0 0;
@@ -22,6 +22,7 @@ header{
   border-radius: 23px;
   border-style: solid;
   padding: 15 15 15 15;
+  margin-top: 10px;
 }
 h1 {
   color:rebeccapurple;
@@ -32,4 +33,20 @@ p {
 }
 img {
   margin-top: 30px;
+}
+button{
+  background-color:cornflowerblue;
+  border-radius: 23px;
+  border-style: solid;
+  padding: 10px 10px 10px 10px;
+  font-size: 24px;
+  color:beige;
+  font-family: "Cinzel Decorative", serif;
+  border-color: black;
+}
+button:hover{
+  background-color: rgba(100,149,237, 0.8);
+}
+button:active{
+  background-color: black;
 }
