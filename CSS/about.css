@@ -27,7 +27,7 @@ body {
   margin: 30px auto;
 }
 
-#profile-info{
+#github_profile,#profile-info{
   display: inline-block;
   padding: 10px 10px 10px 10px;
   border-radius: 23px;
