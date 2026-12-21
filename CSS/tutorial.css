@@ -12,3 +12,24 @@ body {
   padding: 20px;
   text-align: center;
 }
+nav {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  background-color: #0D1117;
+  padding: 12px 24px;
+  border-radius: 25px;
+  border-style: solid;
+  border-color: #62536e;
+  border: 1px;
+}
+
+a{
+  color: #E6EDF3 ;
+  text-decoration: none;
+}
+
+a:hover{
+  color: #c084fc;
+}
