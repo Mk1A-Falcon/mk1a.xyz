@@ -38,7 +38,7 @@ a{
   color: var(--accent);
 }
 p{
-  color: var(--purple);
+  color: var(--text-primary);
   margin-bottom: 0px;
   margin-top: 0px;
   font-family: "Roboto Condensed", serif;
@@ -52,7 +52,8 @@ h3{
 
 h1{
   font-family: "Aston", serif;
-  color: #9D00FF;
+  color: var(--purple);
+  margin: 0px 0px 20px 0px;
 }
 .numerouno{
   font-family: serif;
