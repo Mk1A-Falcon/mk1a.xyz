@@ -34,10 +34,11 @@ header {
 }
 a{
   font-family: "Cinzel Decorative", Arial, Helvetica, sans-serif;
-  color: palevioletred;
   font-weight: 500;
+  color: var(--accent);
 }
 p{
+  color: var(--purple);
   margin-bottom: 0px;
   margin-top: 0px;
   font-family: "Roboto Condensed", serif;
