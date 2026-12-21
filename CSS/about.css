@@ -50,3 +50,12 @@ h1{
   font-family: "Aston", serif;
   color: #9D00FF;
 }
+h2{
+  font-size: 26px;
+  margin: 16px 0px 4px;
+}
+p{
+  font-size: 16px;
+  color: #a3a9b4;
+  margin: 0 0 0 0;
+}
