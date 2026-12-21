@@ -7,10 +7,16 @@ body {
   margin: 0px;
 }
 
+@font-face {
+  font-family: "Aston";
+  src: url(../Fonts/Aston_Script.ttf);
+}
+
 .site-footer{
   margin-top: auto;
   padding: 20px;
   text-align: center;
+  font-family: "Cinzel Decorative", serif ;
 }
 nav {
   display: inline-flex;
