@@ -1,20 +1,22 @@
 body {
   text-align: center;
   background-image: url("../Assets/my-best-ever.jpg");
-  background-size: 100% 100%;
+  background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   min-height: 100vh;
   justify-content: center;
   align-items: center;
   margin: 0 0 0 0;
+  font-family: "Roboto Condensed", sans-serif;
 }
 
 #github_photo{
-  border-radius: 130px;
+  border-radius: 50%;
+  width: 100%; 
   object-fit: cover;
-  object-position: center;
-  display: inline-block;
+  aspect-ratio: 1/1; /* Makes it a square*/
+  display: block;
 }
 
 #profile{
@@ -22,6 +24,7 @@ body {
   grid-template-columns: 270px 1fr;
   gap: 20px;
   max-width: 1000px;
+  align-items: start;
   padding: 10px 10px 10px 10px;
   text-align: left;
   margin: 30px auto;
