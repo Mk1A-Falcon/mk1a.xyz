@@ -16,11 +16,12 @@ body {
   border-radius: 130px;
   object-fit: cover;
   object-position: center;
-  display: block;
+  display: inline-block;
 }
 
 #profile{
-  display: inline-block;
+  display: grid;
+  grid-row: auto;
   padding: 10px 10px 10px 10px;
   border-radius: 23px;
   border-style: solid;
