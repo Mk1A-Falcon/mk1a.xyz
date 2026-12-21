@@ -20,10 +20,8 @@ nav {
   background-color: #0D1117;
   padding: 12px 24px;
   border-radius: 25px;
-  border-style: solid;
-  border-color: #62536e;
-  border: 1px;
-}
+  border: 1px solid #62536e;
+} 
 
 a{
   color: #E6EDF3 ;

@@ -71,22 +71,6 @@ h1{
   border: 4px 4px 4px 4px;
 }
 
-
-nav{
-  background-color:cadetblue;
-  padding: 5px 10px 5px 10px;
-  margin-bottom: 25px;
-  margin-top: 20px;
-  border-radius: 25px;
-}
-
-.navbar {
-  color: palevioletred;
-  padding: 5px 5px 5px 5px;
-  border-radius: 25px;
-  font-weight: 600;
-}
-
 /* emojis from here --> */
 .inline-image-h3{
   height: 18.72px;
