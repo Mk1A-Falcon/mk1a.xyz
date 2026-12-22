@@ -30,8 +30,8 @@ h1 {
   display: inline-block;
 }
 p {
-  font-family: "Cinzel Decorative", serif;
-  color:cadetblue;
+  font-family: "Roboto Condensed", serif;
+  color: var(--text-primary);
 }
 img {
   margin-top: 30px;
