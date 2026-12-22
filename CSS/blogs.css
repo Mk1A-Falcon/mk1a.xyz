@@ -15,7 +15,7 @@ body{
   src: url(../Fonts/augiepixel.ttf);
 }
 
-header{
+.header{
   background-color: black;
   border-color: white;
   font-family: "Augie", serif ;
@@ -23,9 +23,11 @@ header{
   border-style: solid;
   padding: 15 15 15 15;
   margin-top: 10px;
+  display: inline;
 }
 h1 {
   color:rebeccapurple;
+  display: inline-block;
 }
 p {
   font-family: "Cinzel Decorative", serif;
