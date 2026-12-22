@@ -78,6 +78,7 @@ p{
   color: var(--text-primary);
   background-color: var(--text-secondary);
   border: 1px solid var(--border);
+  display: block;
 }
 
 /* ok phone stuff here :> */
