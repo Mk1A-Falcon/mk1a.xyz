@@ -43,7 +43,12 @@ body {
   color: #E6EDF3;
   border: 4px 4px 4px 4px;
 }
-
+#profile-info img{
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
 
 header{
   display: block;
