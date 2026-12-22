@@ -19,6 +19,11 @@ body {
   aspect-ratio: 1/1; /* Makes it a square*/
   display: block;
 }
+.ll{
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-left: 10px;
+}
 
 #profile{
   display: grid;
