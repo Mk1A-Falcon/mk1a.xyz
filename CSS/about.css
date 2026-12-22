@@ -14,7 +14,7 @@ body {
 #github_photo{
   border-radius: 50%;
   width: 100%; 
-  border: 1px solid var(--);
+  border: 1px solid var(--border);
   object-fit: cover;
   aspect-ratio: 1/1; /* Makes it a square*/
   display: block;
@@ -41,10 +41,11 @@ body {
   text-align: left;
   background-color: #0D1117;
   color: #E6EDF3;
-  border: 4px 4px 4px 4px;
+  border: 1px solid var(--border);
 }
+
 #profile-info img{
-  width: 100%;
+  width: 70%;
   height: auto;
   border-radius: 8px;
   display: block;
@@ -74,7 +75,9 @@ p{
   margin: 4 0 4 0;
 }
 #github_profile button{
-  color: var(--)
+  color: var(--text-primary);
+  background-color: var(--text-secondary);
+  border: 1px solid var(--border);
 }
 
 /* ok phone stuff here :> */
